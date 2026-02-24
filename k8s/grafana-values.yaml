@@ -1,0 +1,19 @@
+persistence:
+  enabled: true
+  size: 5Gi
+
+adminPassword: "Password123!"
+
+service:
+  type: NodePort
+  port: 80
+  targetPort: 3000
+  nodePort: 30007
+
+sidecar:
+  dashboards:
+    enabled: true
+    label: grafana_dashboard
+  datasources:
+    enabled: true
+    label: grafana_datasource
